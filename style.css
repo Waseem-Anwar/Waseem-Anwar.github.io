@@ -1229,12 +1229,14 @@ html {
 }
 
 .skill-icon i,
+.skill-icon img,
 .service>i,
 .about-icon i {
     transition: transform 0.4s ease;
 }
 
 .skill-card:hover .skill-icon i,
+.skill-card:hover .skill-icon img,
 .service:hover>i,
 .about-box:hover .about-icon i {
     transform: rotateY(360deg) scale(1.15);
